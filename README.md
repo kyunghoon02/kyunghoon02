@@ -1,12 +1,12 @@
 # Kyunghoon Kim
 
-**Cloud & Infrastructure Engineer**
+**Cloud Infrastructure & Reliability Engineering**
 
-I focus on building reliable and observable cloud infrastructure.
+I build and automate cloud infrastructure, with a focus on observability,
+service reliability, and understanding how systems fail.
 
-I'm also interested in blockchain infrastructure, particularly node operations, RPC systems, and real-time transaction data.
-
----
+I'm also interested in the reliability of Web3 services, particularly
+RPC integrations, transaction processing, and on-chain data pipelines.
 
 ## Tech Stack
 
