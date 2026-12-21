@@ -47,7 +47,7 @@ RPC integrations, transaction processing, and on-chain data pipelines.
 
 ## Awards
 
-- **Bae, Kim & Lee Award** — 2026 AI & Blockchain Business Model Competition, May 2026
+- **Award Recipient** — 2026 AI & Blockchain Business Model Competition, May 2026
 - **University Track Award** — Sui-mming Hackathon 2025, September 2025
 - **Award Recipient** — Blockthon 2025 sponsored by Sui, August 2025
 
