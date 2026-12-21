@@ -54,4 +54,4 @@ RPC integrations, transaction processing, and on-chain data pipelines.
 
 ## Links
 
-[Portfolio](https://kyunghoon.xyz/portfolio) · [Blog](https://kyunghoon.xyz) · [Email](mailto:kyunghoon13@gmail.com)
+[Blog](https://kyunghoon.xyz) · [Email](mailto:kyunghoon13@gmail.com)
