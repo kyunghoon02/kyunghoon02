@@ -40,11 +40,6 @@ RPC integrations, transaction processing, and on-chain data pipelines.
 ![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
-## Education
-
-- **KT Cloud Bootcamp**, Cloud Infrastructure — 2026.05 – 2026.12
-- **Seoil University**, Software Engineering (Associate Degree) — Graduated 2026.02
-
 ## Activities
 
 - **Injective NinjaLabs Korea** — 2026–Present
