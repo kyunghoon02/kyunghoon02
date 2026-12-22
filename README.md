@@ -15,7 +15,7 @@ RPC integrations, transaction processing, and on-chain data pipelines.
   When an alert fires, it collects metrics, logs, and events, analyzes the cause, and writes a report. Conclusions are checked against the stored evidence in a separate step.  
   `Python` `PostgreSQL` `Kubernetes` `Terraform`
 
-- **[Qorvi](https://github.com/kyunghoon02/Qorvi)** — Sanctions exposure tracing for Ethereum addresses (2026.03 – 2026.08)  
+- **[Qorvi](https://github.com/kyunghoon02/Qorvi)** — AML sanctions screening and exposure tracing for Ethereum addresses (2026.03 – 2026.08)  
   Given an address, it checks the OFAC sanctions list, follows stored transfers to find paths to listed addresses, and sets a level through a rule table. Every answer carries the list entry and the transfers behind it.  
   `Go` `PostgreSQL` `Docker` `GitHub Actions`
 
